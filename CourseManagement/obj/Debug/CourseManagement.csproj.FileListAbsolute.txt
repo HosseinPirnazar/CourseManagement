@@ -1,0 +1,6 @@
+C:\Users\hhhhh\Desktop\hossein\CourseManagement\CourseManagement\bin\Debug\CourseManagement.exe.config
+C:\Users\hhhhh\Desktop\hossein\CourseManagement\CourseManagement\bin\Debug\CourseManagement.exe
+C:\Users\hhhhh\Desktop\hossein\CourseManagement\CourseManagement\bin\Debug\CourseManagement.pdb
+C:\Users\hhhhh\Desktop\hossein\CourseManagement\CourseManagement\obj\Debug\CourseManagement.csprojResolveAssemblyReference.cache
+C:\Users\hhhhh\Desktop\hossein\CourseManagement\CourseManagement\obj\Debug\CourseManagement.exe
+C:\Users\hhhhh\Desktop\hossein\CourseManagement\CourseManagement\obj\Debug\CourseManagement.pdb
